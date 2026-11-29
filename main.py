@@ -248,6 +248,8 @@ async def status():
         "image_provider": "OpenAI" if image_ready else None,
         "video_provider": "Replicate" if video_ready else None,
         "access_protected": access_ready,
+        "mcp_endpoint": "/mcp",
+        "mcp_available": access_ready,
         "ready": access_ready and (image_ready or video_ready),
         "note": "Configure GRFN_ACCESS_TOKEN and provider credentials in Render environment variables.",
     }
